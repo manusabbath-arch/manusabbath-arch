@@ -1,7 +1,15 @@
-# Manu Martínez
+<div align="center">
 
-Datos públicos de Uruguay y la región, leídos de la fuente primaria, para personas y para agentes
-de IA.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg" />
+  <img alt="Manu Martínez: datos públicos de Uruguay y la región, de la fuente primaria" src="assets/banner-light.svg" width="100%" />
+</picture>
+
+[![mcp-uruguay](https://img.shields.io/badge/mcp--uruguay-56%20herramientas-1F6FB2)](https://github.com/manusabbath-arch/mcp-uruguay)
+[![uydatos](https://img.shields.io/badge/uydatos-46%20lectores-1F6FB2)](https://github.com/manusabbath-arch/uy-datos-abiertos)
+[![Vitrina](https://img.shields.io/badge/vitrina-abrir-E2A516)](https://mcp.cuantocuestauruguay.com/)
+
+</div>
 
 ## Los dos proyectos
 
